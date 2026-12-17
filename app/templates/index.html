@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Management</title>
+</head>
+<body>
+
+<h1>Employee Management Application</h1>
+
+<h2>Python Flask DevOps Project</h2>
+
+<p>Welcome to Brahma's DevOps Project!</p>
+
+<button onclick="checkHealth()">Check Application Health</button>
+
+<p id="result"></p>
+
+<script>
+async function checkHealth() {
+	const response = await fetch("/health");
+	const data = await response.json();
+	document.getElementById("result").innerText = data.status;
+}
+</script>
+
+</body>
+</html>
